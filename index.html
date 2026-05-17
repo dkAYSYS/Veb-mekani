@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veb İkinci Dizayn Məkani | Tələbələr üçün özünü inkişaf mühiti</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0b2b40, #1a4d5f);
+            color: #f0f0f0;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(2px);
+            border-radius: 30px;
+            padding: 30px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid #ffb347;
+            padding-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            letter-spacing: 2px;
+            color: #ffb347;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            margin-top: 10px;
+            font-style: italic;
+        }
+
+        .intro {
+            background: #0f3b4a;
+            padding: 20px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            border-left: 8px solid #ffb347;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            justify-content: center;
+            margin: 30px 0;
+        }
+
+        .card {
+            background: rgba(255,255,240,0.1);
+            backdrop-filter: blur(4px);
+            border-radius: 20px;
+            padding: 20px;
+            width: 280px;
+            transition: transform 0.3s ease, background 0.3s;
+            text-align: center;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            background: rgba(255,255,240,0.2);
+        }
+
+        .card h3 {
+            color: #ffb347;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+        }
+
+        .skills {
+            background: #07262e;
+            padding: 20px;
+            border-radius: 20px;
+            margin: 30px 0;
+        }
+
+        .skills h2, .resources h2 {
+            color: #ffb347;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+            list-style: none;
+        }
+
+        .skill-list li {
+            background: #ffb347;
+            color: #0b2b40;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-weight: bold;
+        }
+
+        .resources {
+            margin: 30px 0;
+        }
+
+        .resource-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .resource-links a {
+            color: #ffb347;
+            text-decoration: none;
+            background: #0f3b4a;
+            padding: 8px 20px;
+            border-radius: 40px;
+            transition: 0.2s;
+        }
+
+        .resource-links a:hover {
+            background: #ffb347;
+            color: #0b2b40;
+            transform: scale(1.02);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ffb34780;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 700px) {
+            .container {
+                padding: 20px;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎨 Veb Dizayn Məkani</h1>
+            <div class="subtitle">📱 Gələcəyin interfeyslərini yaradan tələbələr üçün</div>
+        </header>
+
+        <div class="intro">
+            <p>✨ <strong>Veb Dizayn Məkani</strong> – veb dizayn ixtisası tələbələrinin öyrəndiklərini paylaşdığı, layihələrini inkişaf etdirdiyi və bir-birindən ilham aldığı rəqəmsal məkandır. Bu səhifə sizin yaradıcılığınıza açılan qapıdır.</p>
+        </div>
+
+        <div class="cards">
+            <div class="card">
+                <h3>🖌️ Dizayn əsasları</h3>
+                <p>Rəng nəzəriyyəsi, tipografiya, kompozisiya və istifadəçi təcrübəsi (UX) haqqında biliklər.</p>
+            </div>
+            <div class="card">
+                <h3>💻 Front-end bacarıqları</h3>
+                <p>HTML5, CSS3, JavaScript, çevik dizayn (responsive) və müasir framework-lərə giriş.</p>
+            </div>
+            <div class="card">
+                <h3>🚀 Layihə çalışmaları</h3>
+                <p>Portfolio, brendinq, interaktiv prototiplər – real dünya layihələri ilə təcrübə qazanın.</p>
+            </div>
+        </div>
+
+        <div class="skills">
+            <h2>⭐ Tələbələrin inkişaf etdirdiyi bacarıqlar</h2>
+            <ul class="skill-list">
+                <li>Figma / Adobe XD</li>
+                <li>Responsive Web Design</li>
+                <li>CSS Grid & Flexbox</li>
+                <li>JavaScript ES6+</li>
+                <li>UI/UI prensipləri</li>
+                <li>Git & GitHub</li>
+            </ul>
+        </div>
+
+        <div class="resources">
+            <h2>📚 Faydalı resurslar</h2>
+            <div class="resource-links">
+                <a href="#">🎓 Dərslər</a>
+                <a href="#">🖼️ Dizayn nümunələri</a>
+                <a href="#">👥 Tələbə qrupu</a>
+                <a href="#">📄 Tapşırıqlar</a>
+            </div>
+        </div>
+
+        <footer>
+            <p>📍 Veb Dizayn Məkani – Tələbə layihəsi | GitHub Pages-də yerləşir</p>
+            <p>✨ “Yaxşı dizayn görünən deyil, hiss ediləndir.” ✨</p>
+        </footer>
+    </div>
+</body>
+</html>
